@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde/Totoiswanto23/cold-email-formula-3d3f9cde/rank.svg)](https://make.fun/bounty/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde)
 [![reward](https://make.fun/badge/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde/Totoiswanto23/cold-email-formula-3d3f9cde/reward.svg)](https://make.fun/bounty/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde)
 
-A tiny program that writes one reusable, copy-paste-ready cold email formula (subject line variants, a personalized opener template, one clear call to action and a short follow-up, under 1000 characters) to `/output/entry.txt`.
+One reusable cold email formula any sales team can copy, fill in and send: four phone-short subject line variants, a personalized opener built on one true trigger fact, a single low-friction call to action (a yes/no reply is enough), and a day-3 follow-up bump — all under 1000 characters, product-agnostic, with a 2-minute fill-in guide.
 
 ## Run it
 
@@ -12,6 +12,8 @@ A tiny program that writes one reusable, copy-paste-ready cold email formula (su
 python3 main.py
 cat /output/entry.txt
 ```
+
+`main.py` writes the formula to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`) and asserts it fits the 1–1000 character gate including the final newline.
 
 ---
 
